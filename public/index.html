@@ -510,6 +510,35 @@ footer{border-top-color:rgba(var(--gold),.3)}
 .bandbtn{transition:box-shadow .18s ease,filter .18s ease;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 3px -1px rgba(0,0,0,.14)}
 .bandbtn:active{box-shadow:inset 0 2px 5px rgba(0,0,0,.28)}
 </style>
+<style id="card-outline">
+/* ===== Section outlines: the cream/white card borders become a soft gold-to-emerald gradient rim.
+   The border keeps its 2px space (made transparent) and the gradient ring is painted over it, so sizes and layout are untouched.
+   The hard cream "lip" under each section becomes a deep near-black green instead. */
+:root{--ring:linear-gradient(160deg,#ffe27a 0%,rgba(226,184,92,.6) 30%,rgba(226,184,92,.28) 55%,rgba(26,170,120,.6) 100%)}
+.card{border-color:transparent;
+  background:linear-gradient(var(--card),var(--card)) padding-box,var(--ring) border-box;
+  box-shadow:0 8px 0 0 #02100b,0 20px 34px -14px rgba(0,0,0,.55)}
+.wallet{background:linear-gradient(145deg,#0a3a2d 0%,#06503b 55%,#082c25 100%) padding-box,var(--ring) border-box}
+.pot{border-color:transparent;
+  background:linear-gradient(115deg,#d68a00 0%,#ffd43b 24%,#fff6c4 42%,#ffd43b 58%,#f5a800 80%,#d68a00 100%) padding-box,linear-gradient(160deg,#a06a00,#4a2e00) border-box;
+  background-size:260% 100%,100% 100%;
+  box-shadow:0 6px 0 0 #5c3a00,0 0 26px rgba(255,190,30,.4)}
+.pot.tap:active{box-shadow:0 3px 0 0 #5c3a00,0 0 26px rgba(255,190,30,.4)}
+.win{border-color:transparent;
+  background:linear-gradient(180deg,var(--amber),#f09e00) padding-box,var(--ring) border-box;
+  box-shadow:0 4px 0 0 #6b4300}
+.toast{border-color:transparent;
+  background:linear-gradient(var(--card),var(--card)) padding-box,var(--ring) border-box;
+  box-shadow:0 4px 0 0 #02100b}
+.wstage{border-color:rgba(226,184,92,.5);box-shadow:inset 0 0 0 2px rgba(255,255,255,.07),inset 0 -34px 60px rgba(0,0,0,.45),0 6px 0 0 #02100b}
+.nt{border-color:transparent;
+  background:linear-gradient(115deg,#d68a00,#ffd43b 25%,#fff3b0 45%,#ffd43b 62%,#f5a800 85%,#d68a00) padding-box,linear-gradient(160deg,#a06a00,#4a2e00) border-box;
+  background-size:260% 100%,100% 100%;
+  box-shadow:0 3px 0 0 #5c3a00,0 0 16px rgba(255,190,30,.45)}
+.ok{border-color:transparent;
+  background:color-mix(in oklab,var(--amber) 20%,transparent) padding-box,var(--ring) border-box}
+.band:not([aria-expanded="false"]){border-bottom-color:rgba(226,184,92,.35)}
+</style>
 </head>
 <body>
 <header><div class="bar">
